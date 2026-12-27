@@ -1,0 +1,7 @@
+# The web app needs no installation (Python standard library only).
+# For src/analysis.py:
+pandas
+# Optional, only for the experimental OCR helper:
+# paddleocr
+# easyocr
+# opencv-python
